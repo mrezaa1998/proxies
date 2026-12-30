@@ -1,0 +1,3 @@
+https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt
+https://github.com/Remiuc0ff/vpn-hiddifycode/tree/main
+
