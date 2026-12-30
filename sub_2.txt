@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
+https://github.com/Remiuc0ff/vpn-hiddifycode/tree/main
